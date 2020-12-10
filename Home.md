@@ -2,11 +2,11 @@
 
 * GitHub
 * PyPI (bot picks up from GitHub release)
-* conda-forge (automatically picks up from PyPI)
+* conda-forge (bot picks up from PyPI)
 * astroconda
 * Zenodo
 
-# How to release on GitHub
+# How to release on GitHub, PyPI, and Zenodo
 
 There are some old release branches but this package is low-traffic enough that we stopped using release branches.
 
