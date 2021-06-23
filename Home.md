@@ -33,5 +33,5 @@ Check the logs under Actions. This should be done automatically when a GitHub Re
 
 * Open a PR on `astroconda/astroconda-contrib` to update recipe. Usually this is done together with `synphot`.
 * Wait for a notification from `conda-forge` feedstock, review its PR, fix (if needed), and merge.
-* Check Zenodo to make sure release is uploaded. Do we need to update Zenodo badge on repo README too?
+* Check Zenodo to make sure release is uploaded at https://zenodo.org/record/5020768
 * Check https://readthedocs.org/projects/stsynphot/builds/
